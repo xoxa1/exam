@@ -1,0 +1,28 @@
+package model;
+
+public class VideoGame {
+    private String name;
+    private String platform;
+    private int year;
+    private String genre;
+    private String publisher;
+    private double global_sales;
+
+    public String getName() { return name; }
+    public void setName(String name) { this.name = name; }
+
+    public String getPlatform() { return platform; }
+    public void setPlatform(String platform) { this.platform = platform; }
+
+    public int getYear() { return year; }
+    public void setYear(int year) { this.year = year; }
+
+    public String getGenre() { return genre; }
+    public void setGenre(String genre) { this.genre = genre; }
+
+    public String getPublisher() { return publisher; }
+    public void setPublisher(String publisher) { this.publisher = publisher; }
+
+    public double getGlobal_sales() { return global_sales; }
+    public void setGlobal_sales(double global_sales) { this.global_sales = global_sales; }
+}

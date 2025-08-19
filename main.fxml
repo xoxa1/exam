@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="controller.VideoGameController">
+    <center>
+        <TableView fx:id="table">
+            <columns>
+                <TableColumn fx:id="nameCol" text="Name" prefWidth="150"/>
+                <TableColumn fx:id="platformCol" text="Platform" prefWidth="100"/>
+                <TableColumn fx:id="yearCol" text="Year" prefWidth="80"/>
+                <TableColumn fx:id="genreCol" text="Genre" prefWidth="120"/>
+                <TableColumn fx:id="publisherCol" text="Publisher" prefWidth="150"/>
+                <TableColumn fx:id="globalSalesCol" text="Global Sales (M)" prefWidth="120"/>
+            </columns>
+        </TableView>
+    </center>
+</BorderPane>
